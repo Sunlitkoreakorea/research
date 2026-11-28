@@ -77,7 +77,7 @@ img { display: block; max-width: 100%; height: auto; }
   transform: translateY(2%); transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s;
 }
 .cover .pages-tag {
-  position: absolute; top: 14px; left: 14px;
+  position: absolute; top: 14px; left: 14px; z-index: 1;
   font-size: 12px; font-weight: 600; color: var(--ink-2);
   background: color-mix(in srgb, var(--bg) 80%, transparent); backdrop-filter: blur(6px);
   padding: 5px 9px; border-radius: 999px; line-height: 1;
