@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=8605d5f8">
+<link rel="stylesheet" href="assets/style.css?v=de46b53a">
 </head>
 <body>
 <main class="pf">
@@ -30,7 +30,7 @@
     <dl class="stats" id="stats"></dl>
   </section>
   <div class="ruler" aria-hidden="true"></div>
-  <div class="cols mono" aria-hidden="true"><span>No.</span><span>Document</span><span>Title</span><span>Key figures</span><span>Date</span></div>
+  <div class="cols mono" aria-hidden="true"><span>No.</span><span>Document</span><span>Title</span><span>Date</span></div>
   <section id="works"></section>
   <footer class="end mono"><span>© 2026 Lee Seojun</span><span>End of index</span></footer>
 </main>
@@ -52,7 +52,6 @@ fetch('papers.json', { cache: 'no-cache' }).then(r => r.json()).then(all => {
     `<div><dt class="mono">Latest</dt><dd>${n ? list[0].date.slice(5).replace('-', '.') : '--'}</dd></div>`;
   document.getElementById('works').innerHTML = list.map((p, i) => {
     const [w, h] = p.sizes[0];
-    const figs = (p.figs || []).map(([v, l]) => `<span><b>${esc(v)}</b><small>${esc(l)}</small></span>`).join('');
     return `<a class="row" href="${esc(p.slug)}/">
       <span class="no">R-${pad(n - i)}</span>
       <figure class="thumb"><img src="${esc(p.slug)}/cover.webp?v=${esc(p.v)}" width="${w}" height="${h}" alt="${esc(p.title)} 첫 쪽"${i > 3 ? ' loading="lazy"' : ''}><i></i><i></i><i></i><i></i></figure>
@@ -61,7 +60,6 @@ fetch('papers.json', { cache: 'no-cache' }).then(r => r.json()).then(all => {
         <h2>${esc(p.title)}</h2>
         ${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}
       </div>
-      <div class="figs">${figs}</div>
       <span class="date">${dot(p.date)}</span>
     </a>`;
   }).join('');
