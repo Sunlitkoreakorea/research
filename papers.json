@@ -335,17 +335,17 @@
     "sub": "IEEE 양식, 한국어판과 영어판",
     "figs": [
       [
-        "0.63배",
+        "0.62배",
         "남자가 더 크지 않은 커플 (실제/무작위)"
       ],
       [
-        "14.5cm",
+        "15.0cm",
         "여성이 원하는 키 차이"
       ]
     ],
     "date": "2026-11-28",
-    "type": "신속 문헌고찰과 메타분석",
-    "title": "연애 시장과 키: 남성 장신 규범의 신속 문헌고찰과 메타분석, 온라인 데이팅 신장-소득 교환비의 재검토",
+    "type": "메타분석",
+    "title": "연애 시장과 키의 상관관계",
     "lang": "ko",
     "alt": {
       "slug": "height-mating-market-en",
@@ -392,11 +392,15 @@
       [
         1700,
         2200
+      ],
+      [
+        1700,
+        2200
       ]
     ],
-    "pages": 10,
-    "kb": 4319,
-    "v": "2611300026"
+    "pages": 11,
+    "kb": 4248,
+    "v": "2611300044"
   },
   {
     "slug": "height-mating-market-en",
@@ -404,8 +408,8 @@
     "sub": "IEEE format, English version",
     "figs": [],
     "date": "2026-11-28",
-    "type": "Rapid review and meta-analysis",
-    "title": "Height in the Mating Market: A Rapid Review and Meta-Analysis of the Male-Taller Norm, with a Re-examination of Online-Dating Height-Income Trade-Offs",
+    "type": "Meta-analysis",
+    "title": "The Relationship Between Height and the Mating Market",
     "lang": "en",
     "alt": {
       "slug": "height-mating-market",
@@ -456,8 +460,8 @@
       ]
     ],
     "pages": 10,
-    "kb": 435,
-    "v": "2611300026"
+    "kb": 437,
+    "v": "2611300044"
   },
   {
     "slug": "first-dating",
