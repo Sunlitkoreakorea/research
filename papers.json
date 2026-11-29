@@ -171,128 +171,6 @@
     "v": "2611291623"
   },
   {
-    "slug": "height-mating-market",
-    "author": "이서준",
-    "sub": "IEEE 양식, 한국어판과 영어판",
-    "figs": [
-      [
-        "0.63배",
-        "남자가 더 크지 않은 커플 (실제/무작위)"
-      ],
-      [
-        "14.2cm",
-        "여성이 원하는 키 차이"
-      ]
-    ],
-    "date": "2026-11-28",
-    "type": "체계적 문헌고찰 및 메타분석",
-    "title": "연애 시장에서의 신장: 남성 장신 규범에 대한 체계적 문헌고찰 및 메타분석과 온라인 데이팅에서 신장과 외모 교환비의 재분석",
-    "lang": "ko",
-    "alt": {
-      "slug": "height-mating-market-en",
-      "label": "English",
-      "lang": "en"
-    },
-    "sizes": [
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ]
-    ],
-    "pages": 9,
-    "kb": 3866,
-    "v": "2611291128"
-  },
-  {
-    "slug": "height-mating-market-en",
-    "author": "이서준",
-    "sub": "IEEE format, English version",
-    "figs": [],
-    "date": "2026-11-28",
-    "type": "Systematic review and meta-analysis",
-    "title": "Height in the Mating Market: A Systematic Review and Meta-Analysis of the Male-Taller Norm, with a Reanalysis of Height-Attractiveness Trade-Offs in Online Dating",
-    "lang": "en",
-    "alt": {
-      "slug": "height-mating-market",
-      "label": "한국어",
-      "lang": "ko"
-    },
-    "hidden": true,
-    "sizes": [
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ],
-      [
-        1700,
-        2200
-      ]
-    ],
-    "pages": 9,
-    "kb": 378,
-    "v": "2611291128"
-  },
-  {
     "slug": "fun-cycle",
     "author": "이서준",
     "sub": "게임, 유튜브, 웹툰/웹소설을 도는 한 학기 주기의 흥미 순환",
@@ -346,6 +224,136 @@
     "pages": 8,
     "kb": 611,
     "v": "2611291129"
+  },
+  {
+    "slug": "height-mating-market",
+    "author": "이서준",
+    "sub": "IEEE 양식, 한국어판과 영어판",
+    "figs": [
+      [
+        "0.63배",
+        "남자가 더 크지 않은 커플 (실제/무작위)"
+      ],
+      [
+        "14.5cm",
+        "여성이 원하는 키 차이"
+      ]
+    ],
+    "date": "2026-11-28",
+    "type": "신속 문헌고찰과 메타분석",
+    "title": "연애 시장과 키: 남성 장신 규범의 신속 문헌고찰과 메타분석, 온라인 데이팅 신장-소득 교환비의 재검토",
+    "lang": "ko",
+    "alt": {
+      "slug": "height-mating-market-en",
+      "label": "English",
+      "lang": "en"
+    },
+    "sizes": [
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ]
+    ],
+    "pages": 10,
+    "kb": 4229,
+    "v": "2611291711"
+  },
+  {
+    "slug": "height-mating-market-en",
+    "author": "이서준",
+    "sub": "IEEE format, English version",
+    "figs": [],
+    "date": "2026-11-28",
+    "type": "Rapid review and meta-analysis",
+    "title": "Height in the Mating Market: A Rapid Review and Meta-Analysis of the Male-Taller Norm, with a Re-examination of Online-Dating Height-Income Trade-Offs",
+    "lang": "en",
+    "alt": {
+      "slug": "height-mating-market",
+      "label": "한국어",
+      "lang": "ko"
+    },
+    "hidden": true,
+    "sizes": [
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ]
+    ],
+    "pages": 10,
+    "kb": 419,
+    "v": "2611291711"
   },
   {
     "slug": "first-dating",
