@@ -1,5 +1,127 @@
 [
   {
+    "slug": "height-mating-market",
+    "author": "이서준",
+    "sub": "IEEE 양식, 한국어판과 영어판",
+    "figs": [
+      [
+        "0.63배",
+        "남자가 더 크지 않은 커플 (실제/무작위)"
+      ],
+      [
+        "14.2cm",
+        "여성이 원하는 키 차이"
+      ]
+    ],
+    "date": "2026-11-28",
+    "type": "체계적 문헌고찰 및 메타분석",
+    "title": "연애 시장에서의 신장: 남성 장신 규범에 대한 체계적 문헌고찰 및 메타분석과 온라인 데이팅에서 신장과 외모 교환비의 재분석",
+    "lang": "ko",
+    "alt": {
+      "slug": "height-mating-market-en",
+      "label": "English",
+      "lang": "en"
+    },
+    "sizes": [
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ]
+    ],
+    "pages": 9,
+    "kb": 3881,
+    "v": "2611291113"
+  },
+  {
+    "slug": "height-mating-market-en",
+    "author": "이서준",
+    "sub": "IEEE format, English version",
+    "figs": [],
+    "date": "2026-11-28",
+    "type": "Systematic review and meta-analysis",
+    "title": "Height in the Mating Market: A Systematic Review and Meta-Analysis of the Male-Taller Norm, with a Reanalysis of Height-Attractiveness Trade-Offs in Online Dating",
+    "lang": "en",
+    "alt": {
+      "slug": "height-mating-market",
+      "label": "한국어",
+      "lang": "ko"
+    },
+    "hidden": true,
+    "sizes": [
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ]
+    ],
+    "pages": 9,
+    "kb": 379,
+    "v": "2611291114"
+  },
+  {
     "slug": "first-dating",
     "author": "이서준",
     "sub": "국내 이성교제 연구와 연령대별 자료를 중심으로",

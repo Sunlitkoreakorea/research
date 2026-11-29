@@ -96,6 +96,12 @@ def write_viewer(p):
         "COUNT": str(len(p["sizes"])),
         "FILENAME": e(p["title"] + ".pdf"),
         "PAGES": "\n".join(imgs),
+        "ALT": (
+            f'<a class="btn txt" href="../{e(p["alt"]["slug"])}/" title="{e(p["alt"]["label"])}" lang="{e(p["alt"].get("lang", ""))}">'
+            '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>'
+            f'<span>{e(p["alt"]["label"])}</span></a>'
+        ) if p.get("alt") else "",
+        "LANG": e(p.get("lang", "ko")),
     }
     for k, v in rep.items():
         tpl = tpl.replace("{{" + k + "}}", v)
@@ -120,6 +126,9 @@ def main():
     ap.add_argument("--sub")
     ap.add_argument("--author")
     ap.add_argument("--fig", action="append", help="'숫자|설명' 형식, 여러 번 가능")
+    ap.add_argument("--lang", help="문서 언어 (ko, en 등)")
+    ap.add_argument("--alt", help="다른 언어판 'slug|버튼 글자|언어' (예: height-en|English|en)")
+    ap.add_argument("--hidden", action="store_true", help="목록 카드에서 숨김 (다른 언어판처럼 alt로만 들어가는 판)")
     ap.add_argument("--rebuild-all", action="store_true")
     a = ap.parse_args()
 
@@ -139,6 +148,13 @@ def main():
             p[k] = getattr(a, k)
     if a.fig:
         p["figs"] = [f.split("|", 1) for f in a.fig]
+    if a.lang:
+        p["lang"] = a.lang
+    if a.alt:
+        parts = a.alt.split("|")
+        p["alt"] = {"slug": parts[0], "label": parts[1] if len(parts) > 1 else parts[0], "lang": parts[2] if len(parts) > 2 else ""}
+    if a.hidden:
+        p["hidden"] = True
     missing = [k for k in ("date", "type", "title") if not p.get(k)]
     if missing:
         sys.exit("새 연구에는 다음이 필요합니다: " + ", ".join("--" + k for k in missing))

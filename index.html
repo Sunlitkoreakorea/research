@@ -36,7 +36,8 @@
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const dateTxt = d => { const [y, m, dd] = d.split('-'); return `${y}. ${+m}. ${+dd}.`; };
 
-fetch('papers.json', { cache: 'no-cache' }).then(r => r.json()).then(list => {
+fetch('papers.json', { cache: 'no-cache' }).then(r => r.json()).then(all => {
+  const list = all.filter(p => !p.hidden);
   list.sort((a, b) => b.date.localeCompare(a.date));
   document.getElementById('count').textContent = list.length;
   document.getElementById('works').innerHTML = list.map((p, i) => {
