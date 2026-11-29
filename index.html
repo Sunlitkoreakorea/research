@@ -13,7 +13,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=b9d0fe29">
+<link rel="stylesheet" href="assets/style.css?v=12e9194a">
 </head>
 <body>
 <main class="pf">
@@ -30,11 +30,13 @@ const dot = d => d.replace(/-/g, '.');
 const byNew = (a, b) => b.date.localeCompare(a.date) || String(b.v).localeCompare(String(a.v));
 
 fetch('papers.json', { cache: 'no-cache' }).then(r => r.json()).then(all => {
-  document.getElementById('works').innerHTML = all.filter(p => !p.hidden).sort(byNew).map((p, i) => {
+  const list = all.filter(p => !p.hidden).sort(byNew);
+  document.getElementById('works').innerHTML = list.map((p, i) => {
     const [w, h] = p.sizes[0];
     return `<li><a href="${esc(p.slug)}/">` +
       `<img class="th" src="${esc(p.slug)}/cover.webp?v=${esc(p.v)}" width="${w}" height="${h}" alt=""${i > 5 ? ' loading="lazy"' : ''}>` +
-      `<span class="tx"><span class="t">${esc(p.title)}</span><time datetime="${esc(p.date)}">${dot(p.date)}</time></span></a></li>`;
+      `<span class="tx"><span class="t">${esc(p.title)}</span><time datetime="${esc(p.date)}">${dot(p.date)}</time></span>` +
+      `<span class="no">${String(list.length - i).padStart(2, '0')}</span></a></li>`;
   }).join('');
 });
 </script>
