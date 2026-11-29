@@ -15,46 +15,54 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=b341d962">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=8605d5f8">
 </head>
 <body>
 <main class="pf">
-  <header class="pf-head">
+  <header class="top mono"><span><b>RSCH</b> / Archive</span><span>Independent research papers</span><span id="rev"></span></header>
+  <section class="hero">
     <div>
-      <p class="eyebrow">RESEARCH</p>
+      <p class="lab mono">Index of papers</p>
       <h1>개인연구</h1>
       <p class="who">이서준 / 민족사관고등학교</p>
     </div>
-    <p class="count"><b id="count">0</b>편</p>
-  </header>
-  <section class="works" id="works"></section>
+    <dl class="stats" id="stats"></dl>
+  </section>
+  <div class="ruler" aria-hidden="true"></div>
+  <div class="cols mono" aria-hidden="true"><span>No.</span><span>Document</span><span>Title</span><span>Key figures</span><span>Date</span></div>
+  <section id="works"></section>
+  <footer class="end mono"><span>© 2026 Lee Seojun</span><span>End of index</span></footer>
 </main>
-<footer class="site">© 2026 이서준</footer>
 
 <script>
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const dateTxt = d => { const [y, m, dd] = d.split('-'); return `${y}. ${+m}. ${+dd}.`; };
+const pad = (n, w = 2) => String(n).padStart(w, '0');
+const dot = d => d.replace(/-/g, '.');
+const byNew = (a, b) => b.date.localeCompare(a.date) || String(b.v).localeCompare(String(a.v));
 
 fetch('papers.json', { cache: 'no-cache' }).then(r => r.json()).then(all => {
-  const list = all.filter(p => !p.hidden);
-  list.sort((a, b) => b.date.localeCompare(a.date));
-  document.getElementById('count').textContent = list.length;
+  const list = all.filter(p => !p.hidden).sort(byNew);
+  const n = list.length;
+  const pages = list.reduce((s, p) => s + (p.pages || 0), 0);
+  document.getElementById('rev').textContent = n ? 'Rev ' + dot(list[0].date) : '';
+  document.getElementById('stats').innerHTML =
+    `<div><dt class="mono">Papers</dt><dd>${pad(n)}</dd></div>` +
+    `<div><dt class="mono">Pages</dt><dd>${pad(pages, 3)}</dd></div>` +
+    `<div><dt class="mono">Latest</dt><dd>${n ? list[0].date.slice(5).replace('-', '.') : '--'}</dd></div>`;
   document.getElementById('works').innerHTML = list.map((p, i) => {
     const [w, h] = p.sizes[0];
-    const figs = (p.figs || []).map(([n, l]) => `<span><b>${esc(n)}</b>${esc(l)}</span>`).join('');
-    return `<a class="work${i === 0 ? ' feature' : ''}" href="${esc(p.slug)}/">
-      <div class="cover">
-        <span class="pages-tag">PDF ${p.pages}쪽</span>
-        <img src="${esc(p.slug)}/cover.webp?v=${esc(p.v)}" width="${w}" height="${h}" alt="${esc(p.title)} 첫 쪽"${i > 2 ? ' loading="lazy"' : ''}>
-      </div>
-      <div class="info">
-        <div class="meta"><span>${dateTxt(p.date)}</span><span>${esc(p.type)}</span></div>
+    const figs = (p.figs || []).map(([v, l]) => `<span><b>${esc(v)}</b><small>${esc(l)}</small></span>`).join('');
+    return `<a class="row" href="${esc(p.slug)}/">
+      <span class="no">R-${pad(n - i)}</span>
+      <figure class="thumb"><img src="${esc(p.slug)}/cover.webp?v=${esc(p.v)}" width="${w}" height="${h}" alt="${esc(p.title)} 첫 쪽"${i > 3 ? ' loading="lazy"' : ''}><i></i><i></i><i></i><i></i></figure>
+      <div>
+        <p class="meta"><span class="mono">PDF ${pad(p.pages)}P</span><span>${esc(p.type)}</span></p>
         <h2>${esc(p.title)}</h2>
         ${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}
-        ${figs ? `<div class="figs">${figs}</div>` : ''}
-        ${i === 0 ? '<span class="go">PDF 보기 <i>→</i></span>' : ''}
       </div>
+      <div class="figs">${figs}</div>
+      <span class="date">${dot(p.date)}</span>
     </a>`;
   }).join('');
 });

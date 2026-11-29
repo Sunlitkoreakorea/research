@@ -14,15 +14,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/style.css?v=b341d962">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=8605d5f8">
 </head>
 <body class="view">
 <header class="vbar">
-  <a class="back" href="../"><i>←</i><span>개인연구</span></a>
+  <a class="back mono" href="../" title="개인연구 목록"><i>←</i><span>Index</span></a>
   <div class="ttl"><b>커플 혐오는 어디에서 비롯되는가?</b><span>이론적 통합 검토 연구보고서  /  2026. 11. 29.  /  이서준</span></div>
   <div class="acts">
-    <span class="pg" id="pg">1 / 6</span>
+    <span class="pg" id="pg">01 / 6</span>
     
     <a class="btn txt" href="paper.pdf" target="_blank" rel="noopener" title="PDF 원문 열기">
       <svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span>원문</span>
@@ -50,7 +53,7 @@ const io = new IntersectionObserver(es => {
   es.forEach(e => seen.set(e.target, e.intersectionRatio));
   let best = 0, bi = 0;
   sheets.forEach((s, i) => { const r = seen.get(s) || 0; if (r > best) { best = r; bi = i; } });
-  pg.textContent = (bi + 1) + ' / ' + sheets.length;
+  pg.textContent = String(bi + 1).padStart(2, '0') + ' / ' + String(sheets.length).padStart(2, '0');
 }, { threshold: [0, .25, .5, .75, 1] });
 sheets.forEach(s => io.observe(s));
 </script>
