@@ -6,7 +6,7 @@
     "figs": [],
     "date": "2026-11-30",
     "type": "Meta-analysis",
-    "title": "Pre-Sleep Screen Use and Sleep Onset Latency: A Systematic Review and Meta-Analysis of Experimental Studies",
+    "title": "Effect of Pre-Sleep Smart Device Use on Sleep Onset Latency",
     "lang": "en",
     "alt": {
       "slug": "bedtime-screen-sleep",
@@ -42,7 +42,7 @@
     ],
     "pages": 6,
     "kb": 175,
-    "v": "2611301718"
+    "v": "2611301932"
   },
   {
     "slug": "bedtime-screen-sleep",
@@ -60,7 +60,7 @@
     ],
     "date": "2026-11-30",
     "type": "메타분석",
-    "title": "자기 전 화면 사용과 입면 잠복기",
+    "title": "취침 전 스마트 기기 사용이 입면 잠복기에 미치는 영향",
     "lang": "ko",
     "sizes": [
       [
@@ -90,7 +90,7 @@
     ],
     "pages": 6,
     "kb": 251,
-    "v": "2611301719",
+    "v": "2611301932",
     "alt": {
       "slug": "bedtime-screen-sleep-en",
       "label": "English",
