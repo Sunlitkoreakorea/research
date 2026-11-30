@@ -1,22 +1,19 @@
 [
   {
-    "slug": "bedtime-screen-sleep",
+    "slug": "bedtime-screen-sleep-en",
     "author": "이서준",
-    "sub": "실험 연구의 체계적 문헌고찰과 메타분석 (IEEE 양식, 영어)",
-    "figs": [
-      [
-        "5.25분",
-        "자기 전 화면 사용으로 늘어난 잠드는 시간 (14개 표본)"
-      ],
-      [
-        "2.46분",
-        "수면 검사나 손목 기록계로 잰 연구만 (구간에 0 포함)"
-      ]
-    ],
+    "sub": "IEEE format, English version",
+    "figs": [],
     "date": "2026-11-30",
-    "type": "메타분석",
-    "title": "자기 전 화면 사용과 잠드는 시간",
+    "type": "Meta-analysis",
+    "title": "Pre-Sleep Screen Use and Sleep Onset Latency: A Systematic Review and Meta-Analysis of Experimental Studies",
     "lang": "en",
+    "alt": {
+      "slug": "bedtime-screen-sleep",
+      "label": "한국어",
+      "lang": "ko"
+    },
+    "hidden": true,
     "sizes": [
       [
         1700,
@@ -45,7 +42,60 @@
     ],
     "pages": 6,
     "kb": 175,
-    "v": "2611301655"
+    "v": "2611301718"
+  },
+  {
+    "slug": "bedtime-screen-sleep",
+    "author": "이서준",
+    "sub": "IEEE 양식, 한국어판과 영어판",
+    "figs": [
+      [
+        "5.25분",
+        "자기 전 화면 사용으로 늘어난 잠드는 시간 (14개 표본)"
+      ],
+      [
+        "2.46분",
+        "수면 검사나 손목 기록계로 잰 연구만 (구간에 0 포함)"
+      ]
+    ],
+    "date": "2026-11-30",
+    "type": "메타분석",
+    "title": "자기 전 화면 사용과 입면 잠복기",
+    "lang": "ko",
+    "sizes": [
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ],
+      [
+        1700,
+        2200
+      ]
+    ],
+    "pages": 6,
+    "kb": 251,
+    "v": "2611301719",
+    "alt": {
+      "slug": "bedtime-screen-sleep-en",
+      "label": "English",
+      "lang": "en"
+    }
   },
   {
     "slug": "anger-music",
